@@ -1,0 +1,37 @@
+name: Atualizar posts do Instagram
+
+on:
+  schedule:
+    - cron: '23 */3 * * *' # a cada 3 horas
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/instagram/**', '.github/workflows/instagram.yml']
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency: instagram
+
+jobs:
+  atualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Buscar posts novos
+        run: python3 .github/instagram/atualizar.py
+      - name: Publicar se houver novidade
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add -A social
+          if git diff --cached --quiet; then echo "Nada novo"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Atualiza posts do Instagram"
+          git pull --rebase origin main
+          git push
+          # Commit feito pelo Actions não publica o site sozinho; este pedido publica
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"
