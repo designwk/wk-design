@@ -39,6 +39,12 @@
  ],
  "bluefootgg_": [
   {
+   "codigo": "DhlyprtNnFs",
+   "imagem": "bluefootgg_-DhlyprtNnFs.jpg",
+   "largura": 1080,
+   "altura": 1440
+  },
+  {
    "codigo": "DhVbkM4x-Je",
    "imagem": "bluefootgg_-DhVbkM4x-Je.jpg",
    "largura": 1080,
@@ -65,12 +71,6 @@
   {
    "codigo": "DbdTwbVxjdJ",
    "imagem": "bluefootgg_-DbdTwbVxjdJ.webp",
-   "largura": 1080,
-   "altura": 1440
-  },
-  {
-   "codigo": "DbdUmr5x_Md",
-   "imagem": "bluefootgg_-DbdUmr5x_Md.webp",
    "largura": 1080,
    "altura": 1440
   }
@@ -157,24 +157,6 @@
    "imagem": "ufem_oficial-DhOxYb2KLfO.webp",
    "largura": 1080,
    "altura": 1440
-  },
-  {
-   "codigo": "DhOtGYHqOfb",
-   "imagem": "ufem_oficial-DhOtGYHqOfb.webp",
-   "largura": 1080,
-   "altura": 1350
-  },
-  {
-   "codigo": "DhEpJ78KZFQ",
-   "imagem": "ufem_oficial-DhEpJ78KZFQ.webp",
-   "largura": 1080,
-   "altura": 1350
-  },
-  {
-   "codigo": "DhWzuswhQx5",
-   "imagem": "ufem_oficial-DhWzuswhQx5.webp",
-   "largura": 1080,
-   "altura": 1181
   }
  ]
 }

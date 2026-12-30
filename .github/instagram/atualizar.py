@@ -12,7 +12,11 @@ from pathlib import Path
 
 PERFIS = ['copamartinsofc_', 'bluefootgg_', 'faith_efootball', 'birkensmensfc', 'ufem_oficial']
 # Posts que não devem aparecer no site: o código é o que vem depois de /p/ no link
-BLOQUEADOS = {'DfIHaEMT5rd'}
+BLOQUEADOS = {
+    'DfIHaEMT5rd',  # Faith: resultados da rodada 19
+    'DhOtGYHqOfb', 'DhEpJ78KZFQ',  # UFEM: tabelas das quartas de final
+    'DhWzuswhQx5',  # UFEM: Feliz Natal da HP Vendas
+}
 MAXIMO = 6
 
 PASTA = Path(__file__).resolve().parents[2] / 'social'
