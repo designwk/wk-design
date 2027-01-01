@@ -39,6 +39,12 @@
  ],
  "bluefootgg_": [
   {
+   "codigo": "DhqUsS8o2tp",
+   "imagem": "bluefootgg_-DhqUsS8o2tp.jpg",
+   "largura": 1080,
+   "altura": 1440
+  },
+  {
    "codigo": "DhnYFIYxbe-",
    "imagem": "bluefootgg_-DhnYFIYxbe-.jpg",
    "largura": 1080,
@@ -65,12 +71,6 @@
   {
    "codigo": "DgaW5scxhOu",
    "imagem": "bluefootgg_-DgaW5scxhOu.webp",
-   "largura": 1080,
-   "altura": 1342
-  },
-  {
-   "codigo": "DgaSEakxYfE",
-   "imagem": "bluefootgg_-DgaSEakxYfE.webp",
    "largura": 1080,
    "altura": 1342
   }
